@@ -1,6 +1,6 @@
 cask "devcleaner-app" do
-  version "1.17.3"
-  sha256 "2ca74f4c5ba71b7d9031d2c475c1167b3c8f622ea184c89bd3cbcd5f03857bc1"
+  version "1.18.0"
+  sha256 "f1a634e3e2bc821037bca7585fc7c0b92c2dea218650b9e36dcf744815182e79"
 
   url "https://devcleaner.app/downloads/DevCleaner-#{version}.dmg"
   name "DevCleaner"
